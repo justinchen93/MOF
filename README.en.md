@@ -193,4 +193,4 @@ One last question for you, the reader who came here on someone else’s behalf.
 
 ---
 
-[Back to the letter](#to-you-reading-this-letter)　·　[中文](README.md)
+[Back to the letter](#to-you-reading-this-letter)　·　[License (CC BY-SA 4.0)](LICENSE)　·　[中文](README.md)
