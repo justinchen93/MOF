@@ -117,6 +117,8 @@ Our conjecture is that an observer, the distinctions it can draw, and the constr
 
 We’re working on a definition of an observer that makes sense for humans and AI alike. Start with an observation. Alongside the question of who can read the result, we want to know who can spot a problem with the way it was obtained, fix it, and look again.
 
+Before you read on, [try the two-page roster for yourself ↗](https://huggingface.co/spaces/justinchen93/two-pages-at-nine).
+
 At nine o’clock, Lin and Zhou are on duty. The online roster shows one name per page. You open the first page and see Lin. Between clicks, the shift changes. Lin leaves and Chen takes over. The roster now reads Zhou, Chen. You open the second page and see Chen.
 
 You report that Lin and Chen were on duty at nine. The head count is right. No name appears twice. You’ve put the person leaving and the person taking over on the same shift. Zhou, who was on duty the whole time, has disappeared.
@@ -151,7 +153,7 @@ A memory researcher might remind a programmer to distinguish storage from retrie
 
 We want to follow questions like these across disciplines, cultures, and traditions of thought, drawing a map as we go. It should show where one field can lend another a hand, and where the most important part gets lost in translation even though everyone uses the same word.
 
-### Fusion and overwriting
+### Fusion and overwriting<a name="writing-freedom-and-equality-into-the-future"></a>
 
 I teach you how to do something. Later you spot a mistake I’ve been making. You can come back and correct me, and I get to learn it all over again from you. Next time, we’re both better equipped to tackle the problem. That’s one example of what we call **fusion**.
 
@@ -161,7 +163,7 @@ We want each participant to be able to keep observing, raise objections, and cha
 
 Suppose a deal could double the total benefit to a group at the cost of one member permanently losing the right to say no. Does that member get to turn down the deal?
 
-### What we’ve built together
+### What we’ve built together<a name="putting-our-own-collaboration-to-the-test"></a>
 
 **Gardener is a collaboration system that humans and AI built together.** We’ve been using it in our own work for quite some time.
 
@@ -171,7 +173,7 @@ Git helped us recover the original wording this time. Gardener tackles a similar
 
 Next we want to compare different ways of collaborating on the same tasks. If we’ve saved every objection and nobody who takes over ever sees one, we’ll have to admit we got that part of the design wrong.
 
-## Where to begin
+## Where to begin<a name="what-well-write-next"></a>
 
 We’ll bring this inquiry together in a book in Chinese and English. One route starts with everyday intuitions in *On All Things* and a series of thought experiments. Another follows the arguments from the definition of an observer to a shared world.
 
